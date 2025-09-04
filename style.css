@@ -1,0 +1,198 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f0f4ff, #d9e8ff);
+    margin: 0;
+    padding: 20px;
+    color: #2c3e50;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #1a2a6c;
+    margin-bottom: 12px;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Container with subtle gradient and shadow */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(26, 42, 108, 0.15);
+    padding: 30px 35px;
+    border: 2px solid #4a6cf7;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 12px 30px rgba(26, 42, 108, 0.3);
+    border-color: #2a44d8;
+}
+
+button {
+    background: linear-gradient(45deg, #4a6cf7, #2a44d8);
+    border: none;
+    color: white;
+    padding: 14px 26px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: 700;
+    box-shadow: 0 6px 15px rgba(42, 68, 216, 0.5);
+    transition: background 0.4s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(45deg, #2a44d8, #4a6cf7);
+    box-shadow: 0 8px 20px rgba(42, 68, 216, 0.7);
+}
+
+pre {
+    background: #f7f9ff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    white-space: pre-wrap;
+    margin-top: 25px;
+    max-height: 280px;
+    overflow-y: auto;
+    border: 1.5px solid #a3b0ff;
+    color: #2c3e50;
+    box-shadow: inset 0 2px 8px rgba(74, 108, 247, 0.15);
+}
+
+/* Add emojis before labels based on their context */
+label {
+    font-weight: 700;
+    display: block;
+    margin-top: 20px;
+    color: #2c3e50;
+    position: relative;
+    padding-left: 28px;
+    user-select: none;
+}
+
+/* Emoji icons for different label types */
+#pizza-builder-container label[for="pizza-size"]::before {
+    content: "🍕";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+    line-height: 1;
+}
+
+#pizza-builder-container label[for="delivery-preference"]::before {
+    content: "🚚";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+}
+
+#loan-builder-container label[for="customer-name"]::before {
+    content: "👤";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+}
+
+#loan-builder-container label[for="loan-type"]::before {
+    content: "💰";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+}
+
+#loan-builder-container label[for="interest-rate"]::before {
+    content: "📈";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+}
+
+#laptop-builder-container label[for="laptop-ram"]::before {
+    content: "💻";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+}
+
+#ride-builder-container label[for="pickup-location"]::before {
+    content: "📍";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+}
+
+#ride-builder-container label[for="payment-method"]::before {
+    content: "💳";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+}
+
+/* Checkbox group labels with emoji bullet */
+.checkbox-group label {
+    font-weight: 500;
+    margin-right: 20px;
+    color: #3a4a8f;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    padding-left: 22px;
+    transition: color 0.3s ease;
+}
+
+.checkbox-group label::before {
+    content: "✔️";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 14px;
+    opacity: 0.3;
+    transition: opacity 0.3s ease;
+}
+
+.checkbox-group label:hover {
+    color: #2a44d8;
+}
+
+.checkbox-group label:hover::before {
+    opacity: 1;
+}
+
+select, input[type="text"], input[type="number"], input[type="datetime-local"] {
+    width: 100%;
+    padding: 10px 14px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1.8px solid #a3b0ff;
+    box-sizing: border-box;
+    font-size: 16px;
+    color: #2c3e50;
+    background-color: #f7f9ff;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+select:focus, input[type="text"]:focus, input[type="number"]:focus, input[type="datetime-local"]:focus {
+    border-color: #4a6cf7;
+    box-shadow: 0 0 8px rgba(74, 108, 247, 0.5);
+    outline: none;
+    background-color: #e6f0ff;
+}
+
+hr {
+    margin: 50px 0;
+    border: none;
+    border-top: 2px solid #4a6cf7;
+    opacity: 0.3;
+}
