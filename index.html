@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Builder Pattern Demo - Step-by-Step Object Construction</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Builder Pattern Demo - Step-by-Step Object Construction</h1>
+
+  <!-- Food Delivery App: Pizza -->
+  <div class="container" id="pizza-builder-container">
+    <h2>Food Delivery App: Build a Pizza Order</h2>
+    <label for="pizza-size">Size:</label>
+    <select id="pizza-size">
+      <option>Small</option>
+      <option selected>Medium</option>
+      <option>Large</option>
+      <option>Extra Large</option>
+    </select>
+
+    <label>Toppings:</label>
+    <div class="checkbox-group" id="pizza-toppings">
+      <label><input type="checkbox" value="Pepperoni" /> Pepperoni</label>
+      <label><input type="checkbox" value="Mushrooms" /> Mushrooms</label>
+      <label><input type="checkbox" value="Onions" /> Onions</label>
+      <label><input type="checkbox" value="Sausage" /> Sausage</label>
+      <label><input type="checkbox" value="Bacon" /> Bacon</label>
+      <label><input type="checkbox" value="Extra cheese" /> Extra cheese</label>
+      <label><input type="checkbox" value="Black olives" /> Black olives</label>
+      <label><input type="checkbox" value="Green peppers" /> Green peppers</label>
+    </div>
+
+    <label>Add-ons:</label>
+    <div class="checkbox-group" id="pizza-addons">
+      <label><input type="checkbox" value="Gluten Free Crust" /> Gluten Free Crust</label>
+      <label><input type="checkbox" value="Stuffed Crust" /> Stuffed Crust</label>
+    </div>
+
+    <label for="delivery-preference">Delivery Preference:</label>
+    <select id="delivery-preference">
+      <option>Standard Delivery</option>
+      <option>Contactless Delivery</option>
+      <option>Pickup</option>
+    </select>
+
+    <button id="build-pizza-btn">Build Pizza Order</button>
+    <pre id="pizza-output">Your pizza order details will appear here.</pre>
+  </div>
+
+  <hr />
+
+  <!-- Banking App: Loan Application -->
+  <div class="container" id="loan-builder-container">
+    <h2>Banking App: Build a Loan Application</h2>
+    <label for="customer-name">Customer Name:</label>
+    <input type="text" id="customer-name" placeholder="John Doe" />
+
+    <label for="loan-type">Loan Type:</label>
+    <select id="loan-type">
+      <option>Home Loan</option>
+      <option>Car Loan</option>
+      <option>Personal Loan</option>
+      <option>Education Loan</option>
+    </select>
+
+    <label for="interest-rate">Interest Rate (%):</label>
+    <input type="number" id="interest-rate" min="0" step="0.01" value="5.5" />
+
+    <label>Documents Submitted:</label>
+    <div class="checkbox-group" id="loan-documents">
+      <label><input type="checkbox" value="ID Proof" /> ID Proof</label>
+      <label><input type="checkbox" value="Income Proof" /> Income Proof</label>
+      <label><input type="checkbox" value="Address Proof" /> Address Proof</label>
+      <label><input type="checkbox" value="Credit Report" /> Credit Report</label>
+    </div>
+
+    <label>Approval Stages:</label>
+    <div class="checkbox-group" id="loan-approval-stages">
+      <label><input type="checkbox" value="Initial Review" /> Initial Review</label>
+      <label><input type="checkbox" value="Credit Check" /> Credit Check</label>
+      <label><input type="checkbox" value="Manager Approval" /> Manager Approval</label>
+      <label><input type="checkbox" value="Final Approval" /> Final Approval</label>
+    </div>
+
+    <button id="build-loan-btn">Build Loan Application</button>
+    <pre id="loan-output">Your loan application details will appear here.</pre>
+  </div>
+
+  <hr />
+
+  <!-- E-commerce App: Customized Laptop -->
+  <div class="container" id="laptop-builder-container">
+    <h2>E-commerce App: Build a Customized Laptop</h2>
+    <label for="laptop-ram">RAM:</label>
+    <select id="laptop-ram">
+      <option>8GB</option>
+      <option selected>16GB</option>
+      <option>32GB</option>
+      <option>64GB</option>
+    </select>
+
+    <label for="laptop-storage">Storage:</label>
+    <select id="laptop-storage">
+      <option>256GB SSD</option>
+      <option selected>512GB SSD</option>
+      <option>1TB SSD</option>
+      <option>2TB SSD</option>
+    </select>
+
+    <label for="laptop-graphics">Graphics Card:</label>
+    <select id="laptop-graphics">
+      <option>Integrated</option>
+      <option>NVIDIA GTX 1650</option>
+      <option>NVIDIA RTX 3060</option>
+      <option>NVIDIA RTX 3080</option>
+    </select>
+
+    <label for="laptop-warranty">Warranty Options:</label>
+    <select id="laptop-warranty">
+      <option>1 Year</option>
+      <option selected>2 Years</option>
+      <option>3 Years</option>
+      <option>5 Years</option>
+    </select>
+
+    <button id="build-laptop-btn">Build Customized Laptop</button>
+    <pre id="laptop-output">Your customized laptop details will appear here.</pre>
+  </div>
+
+  <hr />
+
+  <!-- Ride-Hailing App: Ride Booking -->
+  <div class="container" id="ride-builder-container">
+    <h2>Ride-Hailing App: Build a Ride Booking</h2>
+    <label for="pickup-location">Pickup Location:</label>
+    <input type="text" id="pickup-location" placeholder="123 Main St" />
+
+    <label for="drop-location">Drop Location:</label>
+    <input type="text" id="drop-location" placeholder="456 Elm St" />
+
+    <label for="vehicle-type">Vehicle Type:</label>
+    <select id="vehicle-type">
+      <option>Economy</option>
+      <option>Premium</option>
+      <option>SUV</option>
+      <option>Luxury</option>
+    </select>
+
+    <label for="ride-time">Pickup Time:</label>
+    <input type="datetime-local" id="ride-time" />
+
+    <label for="payment-method">Payment Method:</label>
+    <select id="payment-method">
+      <option>Cash</option>
+      <option>Credit Card</option>
+      <option>Mobile Wallet</option>
+      <option>PayPal</option>
+    </select>
+
+    <button id="build-ride-btn">Build Ride Booking</button>
+    <pre id="ride-output">Your ride booking details will appear here.</pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
